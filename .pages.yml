@@ -1,0 +1,25 @@
+media:
+  input: img
+  output: /img
+content:
+  - name: products
+    label: المنتجات
+    type: file
+    path: products.json
+    format: json
+    fields:
+      - name: products
+        label: المنتجات
+        type: object
+        list:
+          min: 1
+          collapsible: true
+          summary: "{name} - {price}"
+        fields:
+          - { name: name, label: اسم المنتج, type: string, required: true }
+          - { name: price, label: "السعر (ر.س)", type: number, required: true }
+          - { name: photo, label: الصورة, type: image, options: { path: img, input: img, output: /img } }
+          - { name: description, label: وصف قصير, type: text }
+          - { name: category, label: التصنيف, type: select, options: { values: ["باقات جوري","توليب","بوكسات هدايا","أبيض وناعم","زهور موسمية"] } }
+          - { name: badge, label: شارة (اختياري), type: string }
+          - { name: available, label: متوفر, type: boolean, default: true }

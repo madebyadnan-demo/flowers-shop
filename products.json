@@ -1,0 +1,94 @@
+{
+  "products": [
+    {
+      "name": "باقة الجوري الوردي",
+      "description": "جوري وردي وفوشي بتنسيق ناعم",
+      "category": "باقات جوري",
+      "price": 185,
+      "badge": "الأكثر طلباً",
+      "photo": "/img/p1.jpg",
+      "available": true
+    },
+    {
+      "name": "باقة العروس",
+      "description": "جوري وردي وأبيض مع شريط حرير",
+      "category": "باقات جوري",
+      "price": 320,
+      "badge": "فاخر",
+      "photo": "/img/p3.jpg",
+      "available": true
+    },
+    {
+      "name": "جوري أحمر مغلّف",
+      "description": "١٢ وردة حمراء مع ورد مختلط وتغليف أبيض",
+      "category": "باقات جوري",
+      "price": 260,
+      "badge": "",
+      "photo": "/img/p9.jpg",
+      "available": true
+    },
+    {
+      "name": "توليب بنفسجي",
+      "description": "توليب طازج بورق كرافت وبطاقة",
+      "category": "توليب",
+      "price": 140,
+      "badge": "جديد",
+      "photo": "/img/p4.jpg",
+      "available": true
+    },
+    {
+      "name": "توليب وردي",
+      "description": "١٥ زهرة توليب بتغليف دافئ",
+      "category": "توليب",
+      "price": 165,
+      "badge": "",
+      "photo": "/img/p5.jpg",
+      "available": true
+    },
+    {
+      "name": "بوكس هدية مميز",
+      "description": "علبة هدية بشريط ذهبي وبطاقة إهداء",
+      "category": "بوكسات هدايا",
+      "price": 120,
+      "badge": "",
+      "photo": "/img/p6.jpg",
+      "available": true
+    },
+    {
+      "name": "بوكيه الأبيض الناعم",
+      "description": "ورد أبيض ووردي بتنسيق كلاسيكي",
+      "category": "أبيض وناعم",
+      "price": 230,
+      "badge": "الأكثر طلباً",
+      "photo": "/img/p2.jpg",
+      "available": true
+    },
+    {
+      "name": "زهور الربيع البيضاء",
+      "description": "زهور بيضاء صغيرة مناسبة للمواليد",
+      "category": "أبيض وناعم",
+      "price": 110,
+      "badge": "",
+      "photo": "/img/p7.jpg",
+      "available": true
+    },
+    {
+      "name": "جوري الغروب",
+      "description": "جوري برتقالي طبيعي بتنسيق صيفي",
+      "category": "زهور موسمية",
+      "price": 150,
+      "badge": "",
+      "photo": "/img/p10.jpg",
+      "available": true
+    },
+    {
+      "name": "دوّار الشمس",
+      "description": "زهرة مشرقة لتقول شكراً",
+      "category": "زهور موسمية",
+      "price": 95,
+      "badge": "شكر وتقدير",
+      "photo": "/img/p11.jpg",
+      "available": true
+    }
+  ]
+}
